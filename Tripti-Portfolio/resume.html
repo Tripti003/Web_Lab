@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Tripti Dadhich.">
+  <title>Resume | Tripti Dadhich</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html">TD<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a class="active" href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="document-page container">
+    <div class="page-title-row">
+      <div><p class="eyebrow">PROFESSIONAL PROFILE</p><h1>My <span>Resume</span></h1><p class="muted">Education, skills, projects, and achievements.</p></div>
+      <button class="btn btn-gold no-print" type="button" id="printResume">Print / Save as PDF <span>↗</span></button>
+    </div>
+
+    <article class="resume-sheet">
+      <aside class="resume-sidebar">
+        <div class="sidebar-photo">
+          <!-- Add images/profile.jpg to display your photo here. -->
+          <img src="images/profile.jpg" alt="Tripti Dadhich" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <div class="photo-placeholder"><span>TD</span></div>
+        </div>
+        <section class="side-section">
+          <h2>Technical Skills</h2>
+          <h3>Programming & Web</h3>
+          <div class="skill-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>C Programming</span></div>
+          <h3>Databases</h3><div class="skill-pills"><span>SQL</span><span>DBMS</span></div>
+          <h3>Tools & Design</h3><div class="skill-pills"><span>Canva</span><span>Creative Designing</span></div>
+        </section>
+        <section class="side-section">
+          <h2>Languages</h2><p>English · Kannada · Hindi</p>
+        </section>
+        <section class="side-section">
+          <h2>Areas of Interest</h2><ul class="side-list"><li>Web Development</li><li>Creative Designing</li><li>AI in Business Analysis</li></ul>
+        </section>
+        <section class="side-section">
+          <h2>Hobbies</h2><ul class="side-list"><li>Painting</li><li>Playing Badminton</li><li>Travelling</li><li>Reading</li><li>Listening to Music</li></ul>
+        </section>
+      </aside>
+
+      <div class="resume-main">
+        <header class="resume-heading">
+          <p class="eyebrow">CURRICULUM VITAE</p>
+          <h2>Tripti Dadhich</h2><p class="resume-role">Computer Science Engineering Student</p>
+          <div class="contact-grid">
+            <span>☎ 9480310101</span><span>✉ triptidadhich2006@gmail.com</span><span>⌖ Bengaluru, Karnataka, India</span>
+            <a href="https://www.linkedin.com/in/tripti-dadhich-a1778b347/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/Tripti003" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </header>
+
+        <section class="resume-section">
+          <h2>Career Objective</h2>
+          <p>To continuously learn, develop technical skills, and contribute to meaningful projects. I aspire to expand my knowledge and pursue higher studies in a business school for an MBA, combining technical expertise with business and management skills.</p>
+        </section>
+
+        <section class="resume-section">
+          <h2>Education</h2>
+          <div class="timeline-item"><div class="timeline-top"><h3>Bachelor of Engineering – Computer Science</h3><span class="date-label">Currently pursuing</span></div><p class="institution">Bangalore Institute of Technology</p><p>5th Semester <span class="separator">·</span> Current CGPA: <strong>9.64</strong></p></div>
+          <div class="timeline-item"><div class="timeline-top"><h3>Pre-University Course (PUC)</h3></div><p class="institution">KLE's Independent PU College</p><p>Percentage: <strong>97.17%</strong></p></div>
+          <div class="timeline-item"><div class="timeline-top"><h3>10th Standard</h3></div><p class="institution">Camlin English School</p><p>Percentage: <strong>99.36%</strong></p></div>
+        </section>
+
+        <section class="resume-section" id="projects">
+          <h2>Projects</h2>
+          <div class="project-entry"><h3>Periodic Table</h3><p>A project based on the periodic table of elements.</p></div>
+          <div class="project-entry"><h3>ManHole Monitoring System</h3><p>A system designed for monitoring manholes.</p></div>
+          <div class="project-entry"><h3>TurboSafe: Wind Farm Safety System</h3><p>A project focused on improving safety in wind farms.</p></div>
+          <div class="project-entry"><h3>AgriGuard AI <span class="status-tag">Ongoing</span></h3><p>An ongoing project involving artificial intelligence for agriculture.</p></div>
+        </section>
+
+        <section class="resume-section" id="achievements">
+          <h2>Achievements</h2>
+          <ul class="achievement-list">
+            <li><strong>5th State Topper</strong><span>10th Standard</span></li>
+            <li><strong>3rd Rank in College</strong><span>Pre-University Course (PUC)</span></li>
+            <li><strong>Consolation Prize</strong><span>ManHole Monitoring System project</span></li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand brand-light" href="index.html">TD<span>.</span></a><p>Tripti Dadhich · Resume</p><p>© <span class="current-year"></span> Tripti Dadhich</p></div></footer>
+</body>
+</html>
